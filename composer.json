@@ -1,0 +1,23 @@
+{
+  "name": "santiago/app_salon",
+  "description": "Proyecto PHP, MVC,SQL SASS,GULP",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "MVC\\": "./",
+      "Controllers\\": "./controllers",
+      "Model\\": "./models",
+      "Classes\\": "./classes"
+    }
+  },
+  "authors": [
+    {
+      "name": "erick",
+      "email": "santiago1120.2001@gmail.com"
+    }
+  ],
+  "require": {
+    "phpmailer/phpmailer": "^7.0",
+    "vlucas/phpdotenv": "^5.6"
+  }
+}
